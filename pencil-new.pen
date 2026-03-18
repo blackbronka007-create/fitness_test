@@ -1,0 +1,4007 @@
+{
+  "version": "2.8",
+  "children": [
+    {
+      "type": "frame",
+      "id": "7v2Gf",
+      "x": 0,
+      "y": 220,
+      "name": "Hero Prelanding",
+      "width": 390,
+      "height": 844,
+      "fill": "#0B0B0E",
+      "layout": "none",
+      "children": [
+        {
+          "type": "frame",
+          "id": "BI7k7",
+          "x": 0,
+          "y": 0,
+          "name": "Hero BG",
+          "width": 390,
+          "height": 520,
+          "fill": {
+            "type": "image",
+            "enabled": true,
+            "url": "./images/generated-1773766700059.png",
+            "mode": "fill"
+          }
+        },
+        {
+          "type": "frame",
+          "id": "70p03",
+          "x": 0,
+          "y": 0,
+          "name": "Gradient Overlay",
+          "enabled": false,
+          "width": 390,
+          "height": 520,
+          "fill": {
+            "type": "gradient",
+            "gradientType": "linear",
+            "enabled": true,
+            "rotation": 180,
+            "size": {
+              "height": 1
+            },
+            "colors": [
+              {
+                "color": "#0B0B0E00",
+                "position": 0
+              },
+              {
+                "color": "#0B0B0E99",
+                "position": 0.5
+              },
+              {
+                "color": "#0B0B0EFF",
+                "position": 1
+              }
+            ]
+          }
+        },
+        {
+          "type": "frame",
+          "id": "PsyW8",
+          "x": 0,
+          "y": 320,
+          "name": "Content",
+          "width": 390,
+          "layout": "vertical",
+          "gap": 24,
+          "padding": [
+            0,
+            24,
+            32,
+            24
+          ],
+          "children": [
+            {
+              "type": "frame",
+              "id": "1vDzM",
+              "name": "Badge",
+              "fill": "#E85A7618",
+              "cornerRadius": 100,
+              "gap": 6,
+              "padding": [
+                6,
+                14
+              ],
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "ellipse",
+                  "id": "JrJpr",
+                  "name": "badgeDot",
+                  "fill": "#E85A76",
+                  "width": 6,
+                  "height": 6
+                },
+                {
+                  "type": "text",
+                  "id": "PK3RR",
+                  "name": "badgeText",
+                  "fill": "#E85A76",
+                  "content": "Бесплатный подбор",
+                  "fontFamily": "DM Sans",
+                  "fontSize": 12,
+                  "fontWeight": "600",
+                  "letterSpacing": 0.3
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "id": "Q250G",
+              "name": "Headline",
+              "fill": "#FAFAF9",
+              "textGrowth": "fixed-width",
+              "width": "fill_container",
+              "content": "Подберем программу тренировок под твою цель за 30 секунд",
+              "lineHeight": 1.2,
+              "fontFamily": "Fraunces",
+              "fontSize": 28,
+              "fontWeight": "600",
+              "letterSpacing": -0.5
+            },
+            {
+              "type": "text",
+              "id": "rPVOl",
+              "name": "Subheadline",
+              "fill": "#A0A0A8",
+              "textGrowth": "fixed-width",
+              "width": "fill_container",
+              "content": "Похудение, ягодицы, пресс, восстановление — всё в одной подписке",
+              "lineHeight": 1.5,
+              "fontFamily": "DM Sans",
+              "fontSize": 16,
+              "fontWeight": "normal"
+            },
+            {
+              "type": "frame",
+              "id": "UpHxZ",
+              "name": "Stats Row",
+              "width": "fill_container",
+              "justifyContent": "space_between",
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "IhcPs",
+                  "name": "Stat 1",
+                  "width": "fill_container",
+                  "layout": "vertical",
+                  "gap": 4,
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "7I6Nt",
+                      "name": "stat1val",
+                      "fill": "#FAFAF9",
+                      "content": "580 000",
+                      "fontFamily": "DM Sans",
+                      "fontSize": 24,
+                      "fontWeight": "700",
+                      "letterSpacing": -0.8
+                    },
+                    {
+                      "type": "text",
+                      "id": "bZDpa",
+                      "name": "stat1label",
+                      "fill": "#6B6B70",
+                      "content": "девушек уже\nтренируются",
+                      "lineHeight": 1.4,
+                      "textAlign": "center",
+                      "fontFamily": "DM Sans",
+                      "fontSize": 12,
+                      "fontWeight": "500"
+                    }
+                  ]
+                },
+                {
+                  "type": "rectangle",
+                  "id": "IbIo9",
+                  "name": "Divider 1",
+                  "fill": "#2A2A2E",
+                  "width": 1,
+                  "height": 40
+                },
+                {
+                  "type": "frame",
+                  "id": "aMJJ8",
+                  "name": "Stat 2",
+                  "width": "fill_container",
+                  "layout": "vertical",
+                  "gap": 4,
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "C51Pr",
+                      "name": "stat2val",
+                      "fill": "#FAFAF9",
+                      "content": "16",
+                      "fontFamily": "DM Sans",
+                      "fontSize": 24,
+                      "fontWeight": "700",
+                      "letterSpacing": -0.8
+                    },
+                    {
+                      "type": "text",
+                      "id": "rtdn7",
+                      "name": "stat2label",
+                      "fill": "#6B6B70",
+                      "content": "программ",
+                      "lineHeight": 1.4,
+                      "textAlign": "center",
+                      "fontFamily": "DM Sans",
+                      "fontSize": 12,
+                      "fontWeight": "500"
+                    }
+                  ]
+                },
+                {
+                  "type": "rectangle",
+                  "id": "4rlfh",
+                  "name": "Divider 2",
+                  "fill": "#2A2A2E",
+                  "width": 1,
+                  "height": 40
+                },
+                {
+                  "type": "frame",
+                  "id": "XOYUp",
+                  "name": "Stat 3",
+                  "width": "fill_container",
+                  "layout": "vertical",
+                  "gap": 4,
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "wOAa7",
+                      "name": "stat3val",
+                      "fill": "#FAFAF9",
+                      "content": "480+",
+                      "fontFamily": "DM Sans",
+                      "fontSize": 24,
+                      "fontWeight": "700",
+                      "letterSpacing": -0.8
+                    },
+                    {
+                      "type": "text",
+                      "id": "5kCSh",
+                      "name": "stat3label",
+                      "fill": "#6B6B70",
+                      "content": "тренировок",
+                      "lineHeight": 1.4,
+                      "textAlign": "center",
+                      "fontFamily": "DM Sans",
+                      "fontSize": 12,
+                      "fontWeight": "500"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "zCEwe",
+              "name": "CTA Button",
+              "width": "fill_container",
+              "fill": {
+                "type": "gradient",
+                "gradientType": "linear",
+                "enabled": true,
+                "rotation": 90,
+                "size": {
+                  "height": 1
+                },
+                "colors": [
+                  {
+                    "color": "#E85A76",
+                    "position": 0
+                  },
+                  {
+                    "color": "#D94468",
+                    "position": 1
+                  }
+                ]
+              },
+              "cornerRadius": 14,
+              "effect": {
+                "type": "shadow",
+                "shadowType": "outer",
+                "color": "#E85A7640",
+                "offset": {
+                  "x": 0,
+                  "y": 8
+                },
+                "blur": 24
+              },
+              "padding": [
+                18,
+                32
+              ],
+              "justifyContent": "center",
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "text",
+                  "id": "uMPC6",
+                  "name": "ctaText",
+                  "fill": "#FFFFFF",
+                  "content": "Подобрать программу",
+                  "fontFamily": "DM Sans",
+                  "fontSize": 17,
+                  "fontWeight": "600",
+                  "letterSpacing": 0.2
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "id": "Ijr9J",
+              "name": "Helper Text",
+              "fill": "#6B6B70",
+              "textGrowth": "fixed-width",
+              "width": "fill_container",
+              "content": "Без оплаты · Займет 30 секунд",
+              "textAlign": "center",
+              "fontFamily": "DM Sans",
+              "fontSize": 13,
+              "fontWeight": "normal"
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "kin8Q",
+          "x": 0,
+          "y": 0,
+          "name": "Top Gradient",
+          "enabled": false,
+          "width": 390,
+          "height": 120,
+          "fill": {
+            "type": "gradient",
+            "gradientType": "linear",
+            "enabled": true,
+            "rotation": 0,
+            "size": {
+              "height": 1
+            },
+            "colors": [
+              {
+                "color": "#0B0B0E99",
+                "position": 0
+              },
+              {
+                "color": "#0B0B0E00",
+                "position": 1
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "type": "frame",
+      "id": "OxsCj",
+      "x": 460,
+      "y": 1280,
+      "name": "Hero — Похудение",
+      "width": 390,
+      "height": 844,
+      "fill": "#0B0B0E",
+      "layout": "none",
+      "children": [
+        {
+          "type": "frame",
+          "id": "0L3Nt",
+          "x": 0,
+          "y": 0,
+          "name": "Hero BG",
+          "width": 390,
+          "height": 520,
+          "fill": {
+            "type": "image",
+            "enabled": true,
+            "url": "./images/generated-1773766330620.png",
+            "mode": "fill"
+          }
+        },
+        {
+          "type": "frame",
+          "id": "AEKoD",
+          "x": 0,
+          "y": 0,
+          "name": "Gradient Overlay",
+          "width": 390,
+          "height": 520,
+          "fill": {
+            "type": "gradient",
+            "gradientType": "linear",
+            "enabled": true,
+            "rotation": 180,
+            "size": {
+              "height": 1
+            },
+            "colors": [
+              {
+                "color": "#0B0B0E00",
+                "position": 0
+              },
+              {
+                "color": "#0B0B0E99",
+                "position": 0.5
+              },
+              {
+                "color": "#0B0B0EFF",
+                "position": 1
+              }
+            ]
+          }
+        },
+        {
+          "type": "frame",
+          "id": "HYVIq",
+          "x": 0,
+          "y": 320,
+          "name": "Content",
+          "width": 390,
+          "layout": "vertical",
+          "gap": 24,
+          "padding": [
+            0,
+            24,
+            32,
+            24
+          ],
+          "children": [
+            {
+              "type": "frame",
+              "id": "4ufkk",
+              "name": "Badge",
+              "fill": "#E85A7618",
+              "cornerRadius": 100,
+              "gap": 6,
+              "padding": [
+                6,
+                14
+              ],
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "ellipse",
+                  "id": "pmsft",
+                  "name": "badgeDot",
+                  "fill": "#E85A76",
+                  "width": 6,
+                  "height": 6
+                },
+                {
+                  "type": "text",
+                  "id": "Vl64T",
+                  "name": "badgeText",
+                  "fill": "#E85A76",
+                  "content": "Подбор за 30 секунд",
+                  "fontFamily": "DM Sans",
+                  "fontSize": 12,
+                  "fontWeight": "600",
+                  "letterSpacing": 0.3
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "id": "ZlrxP",
+              "name": "Headline",
+              "fill": "#FAFAF9",
+              "textGrowth": "fixed-width",
+              "width": "fill_container",
+              "content": "Похудей без голодовок и срывов — программа подстроится под тебя",
+              "lineHeight": 1.2,
+              "fontFamily": "Fraunces",
+              "fontSize": 28,
+              "fontWeight": "600",
+              "letterSpacing": -0.5
+            },
+            {
+              "type": "text",
+              "id": "pJovj",
+              "name": "Subheadline",
+              "fill": "#A0A0A8",
+              "textGrowth": "fixed-width",
+              "width": "fill_container",
+              "content": "Интервальные, кардио, жиросжигающие тренировки от 15 минут в день",
+              "lineHeight": 1.5,
+              "fontFamily": "DM Sans",
+              "fontSize": 16,
+              "fontWeight": "normal"
+            },
+            {
+              "type": "frame",
+              "id": "6AhML",
+              "name": "Stats Row",
+              "width": "fill_container",
+              "justifyContent": "space_between",
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "Itlk1",
+                  "name": "Stat 1",
+                  "width": "fill_container",
+                  "layout": "vertical",
+                  "gap": 4,
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "sU1Ak",
+                      "name": "stat1val",
+                      "fill": "#FAFAF9",
+                      "content": "580 000",
+                      "fontFamily": "DM Sans",
+                      "fontSize": 24,
+                      "fontWeight": "700",
+                      "letterSpacing": -0.8
+                    },
+                    {
+                      "type": "text",
+                      "id": "9hYXy",
+                      "name": "stat1label",
+                      "fill": "#6B6B70",
+                      "content": "девушек уже\nтренируются",
+                      "lineHeight": 1.4,
+                      "textAlign": "center",
+                      "fontFamily": "DM Sans",
+                      "fontSize": 12,
+                      "fontWeight": "500"
+                    }
+                  ]
+                },
+                {
+                  "type": "rectangle",
+                  "id": "1ARD0",
+                  "name": "Divider 1",
+                  "fill": "#2A2A2E",
+                  "width": 1,
+                  "height": 40
+                },
+                {
+                  "type": "frame",
+                  "id": "w9ZJH",
+                  "name": "Stat 2",
+                  "width": "fill_container",
+                  "layout": "vertical",
+                  "gap": 4,
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "7cfO0",
+                      "name": "stat2val",
+                      "fill": "#FAFAF9",
+                      "content": "16",
+                      "fontFamily": "DM Sans",
+                      "fontSize": 24,
+                      "fontWeight": "700",
+                      "letterSpacing": -0.8
+                    },
+                    {
+                      "type": "text",
+                      "id": "dUhSO",
+                      "name": "stat2label",
+                      "fill": "#6B6B70",
+                      "content": "программ",
+                      "lineHeight": 1.4,
+                      "textAlign": "center",
+                      "fontFamily": "DM Sans",
+                      "fontSize": 12,
+                      "fontWeight": "500"
+                    }
+                  ]
+                },
+                {
+                  "type": "rectangle",
+                  "id": "tBBoa",
+                  "name": "Divider 2",
+                  "fill": "#2A2A2E",
+                  "width": 1,
+                  "height": 40
+                },
+                {
+                  "type": "frame",
+                  "id": "xWoPz",
+                  "name": "Stat 3",
+                  "width": "fill_container",
+                  "layout": "vertical",
+                  "gap": 4,
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "ora5Z",
+                      "name": "stat3val",
+                      "fill": "#FAFAF9",
+                      "content": "480+",
+                      "fontFamily": "DM Sans",
+                      "fontSize": 24,
+                      "fontWeight": "700",
+                      "letterSpacing": -0.8
+                    },
+                    {
+                      "type": "text",
+                      "id": "uCKfe",
+                      "name": "stat3label",
+                      "fill": "#6B6B70",
+                      "content": "тренировок",
+                      "lineHeight": 1.4,
+                      "textAlign": "center",
+                      "fontFamily": "DM Sans",
+                      "fontSize": 12,
+                      "fontWeight": "500"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "fkDzz",
+              "name": "CTA Button",
+              "width": "fill_container",
+              "fill": {
+                "type": "gradient",
+                "gradientType": "linear",
+                "enabled": true,
+                "rotation": 90,
+                "size": {
+                  "height": 1
+                },
+                "colors": [
+                  {
+                    "color": "#E85A76",
+                    "position": 0
+                  },
+                  {
+                    "color": "#D94468",
+                    "position": 1
+                  }
+                ]
+              },
+              "cornerRadius": 14,
+              "effect": {
+                "type": "shadow",
+                "shadowType": "outer",
+                "color": "#E85A7640",
+                "offset": {
+                  "x": 0,
+                  "y": 8
+                },
+                "blur": 24
+              },
+              "padding": [
+                18,
+                32
+              ],
+              "justifyContent": "center",
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "text",
+                  "id": "N1JxR",
+                  "name": "ctaText",
+                  "fill": "#FFFFFF",
+                  "content": "Начать худеть",
+                  "fontFamily": "DM Sans",
+                  "fontSize": 17,
+                  "fontWeight": "600",
+                  "letterSpacing": 0.2
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "id": "Qxkby",
+              "name": "Helper Text",
+              "fill": "#6B6B70",
+              "textGrowth": "fixed-width",
+              "width": "fill_container",
+              "content": "Без диет · Результат с 6-го дня",
+              "textAlign": "center",
+              "fontFamily": "DM Sans",
+              "fontSize": 13,
+              "fontWeight": "normal"
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "qnvLo",
+          "x": 0,
+          "y": 0,
+          "name": "Top Gradient",
+          "enabled": false,
+          "width": 390,
+          "height": 120,
+          "fill": {
+            "type": "gradient",
+            "gradientType": "linear",
+            "enabled": true,
+            "rotation": 0,
+            "size": {
+              "height": 1
+            },
+            "colors": [
+              {
+                "color": "#0B0B0E99",
+                "position": 0
+              },
+              {
+                "color": "#0B0B0E00",
+                "position": 1
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "type": "frame",
+      "id": "0x1h7",
+      "x": 920,
+      "y": 1280,
+      "name": "Hero — Ягодицы",
+      "width": 390,
+      "height": 844,
+      "fill": "#0B0B0E",
+      "layout": "none",
+      "children": [
+        {
+          "type": "frame",
+          "id": "9YF94",
+          "x": 0,
+          "y": 0,
+          "name": "Hero BG",
+          "width": 390,
+          "height": 520,
+          "fill": {
+            "type": "image",
+            "enabled": true,
+            "url": "./images/generated-1773766723903.png",
+            "mode": "fill"
+          }
+        },
+        {
+          "type": "frame",
+          "id": "PgHu6",
+          "x": 0,
+          "y": 0,
+          "name": "Gradient Overlay",
+          "width": 390,
+          "height": 520,
+          "fill": {
+            "type": "gradient",
+            "gradientType": "linear",
+            "enabled": true,
+            "rotation": 180,
+            "size": {
+              "height": 1
+            },
+            "colors": [
+              {
+                "color": "#0B0B0E00",
+                "position": 0
+              },
+              {
+                "color": "#0B0B0E99",
+                "position": 0.5
+              },
+              {
+                "color": "#0B0B0EFF",
+                "position": 1
+              }
+            ]
+          }
+        },
+        {
+          "type": "frame",
+          "id": "5B9zt",
+          "x": 0,
+          "y": 320,
+          "name": "Content",
+          "width": 390,
+          "layout": "vertical",
+          "gap": 24,
+          "padding": [
+            0,
+            24,
+            32,
+            24
+          ],
+          "children": [
+            {
+              "type": "frame",
+              "id": "N6gZC",
+              "name": "Badge",
+              "fill": "#E85A7618",
+              "cornerRadius": 100,
+              "gap": 6,
+              "padding": [
+                6,
+                14
+              ],
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "ellipse",
+                  "id": "J8E47",
+                  "name": "badgeDot",
+                  "fill": "#E85A76",
+                  "width": 6,
+                  "height": 6
+                },
+                {
+                  "type": "text",
+                  "id": "gPTN7",
+                  "name": "badgeText",
+                  "fill": "#E85A76",
+                  "content": "Подбор за 30 секунд",
+                  "fontFamily": "DM Sans",
+                  "fontSize": 12,
+                  "fontWeight": "600",
+                  "letterSpacing": 0.3
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "id": "OLN5S",
+              "name": "Headline",
+              "fill": "#FAFAF9",
+              "textGrowth": "fixed-width",
+              "width": "fill_container",
+              "content": "Круглые ягодицы за 4 недели — без приседаний с большим весом",
+              "lineHeight": 1.2,
+              "fontFamily": "Fraunces",
+              "fontSize": 28,
+              "fontWeight": "600",
+              "letterSpacing": -0.5
+            },
+            {
+              "type": "text",
+              "id": "CMdLL",
+              "name": "Subheadline",
+              "fill": "#A0A0A8",
+              "textGrowth": "fixed-width",
+              "width": "fill_container",
+              "content": "Точечные программы на ягодицы: дома или в зале, от 20 минут",
+              "lineHeight": 1.5,
+              "fontFamily": "DM Sans",
+              "fontSize": 16,
+              "fontWeight": "normal"
+            },
+            {
+              "type": "frame",
+              "id": "qMAkI",
+              "name": "Stats Row",
+              "width": "fill_container",
+              "justifyContent": "space_between",
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "8IDDi",
+                  "name": "Stat 1",
+                  "width": "fill_container",
+                  "layout": "vertical",
+                  "gap": 4,
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "TPKvS",
+                      "name": "stat1val",
+                      "fill": "#FAFAF9",
+                      "content": "580 000",
+                      "fontFamily": "DM Sans",
+                      "fontSize": 24,
+                      "fontWeight": "700",
+                      "letterSpacing": -0.8
+                    },
+                    {
+                      "type": "text",
+                      "id": "Oiff4",
+                      "name": "stat1label",
+                      "fill": "#6B6B70",
+                      "content": "девушек уже\nтренируются",
+                      "lineHeight": 1.4,
+                      "textAlign": "center",
+                      "fontFamily": "DM Sans",
+                      "fontSize": 12,
+                      "fontWeight": "500"
+                    }
+                  ]
+                },
+                {
+                  "type": "rectangle",
+                  "id": "s7W3z",
+                  "name": "Divider 1",
+                  "fill": "#2A2A2E",
+                  "width": 1,
+                  "height": 40
+                },
+                {
+                  "type": "frame",
+                  "id": "IdRzs",
+                  "name": "Stat 2",
+                  "width": "fill_container",
+                  "layout": "vertical",
+                  "gap": 4,
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "T6mKz",
+                      "name": "stat2val",
+                      "fill": "#FAFAF9",
+                      "content": "16",
+                      "fontFamily": "DM Sans",
+                      "fontSize": 24,
+                      "fontWeight": "700",
+                      "letterSpacing": -0.8
+                    },
+                    {
+                      "type": "text",
+                      "id": "kbvFa",
+                      "name": "stat2label",
+                      "fill": "#6B6B70",
+                      "content": "программ",
+                      "lineHeight": 1.4,
+                      "textAlign": "center",
+                      "fontFamily": "DM Sans",
+                      "fontSize": 12,
+                      "fontWeight": "500"
+                    }
+                  ]
+                },
+                {
+                  "type": "rectangle",
+                  "id": "BQS3A",
+                  "name": "Divider 2",
+                  "fill": "#2A2A2E",
+                  "width": 1,
+                  "height": 40
+                },
+                {
+                  "type": "frame",
+                  "id": "Ux3Zu",
+                  "name": "Stat 3",
+                  "width": "fill_container",
+                  "layout": "vertical",
+                  "gap": 4,
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "9gUrQ",
+                      "name": "stat3val",
+                      "fill": "#FAFAF9",
+                      "content": "480+",
+                      "fontFamily": "DM Sans",
+                      "fontSize": 24,
+                      "fontWeight": "700",
+                      "letterSpacing": -0.8
+                    },
+                    {
+                      "type": "text",
+                      "id": "GV1Ty",
+                      "name": "stat3label",
+                      "fill": "#6B6B70",
+                      "content": "тренировок",
+                      "lineHeight": 1.4,
+                      "textAlign": "center",
+                      "fontFamily": "DM Sans",
+                      "fontSize": 12,
+                      "fontWeight": "500"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "rjZ4K",
+              "name": "CTA Button",
+              "width": "fill_container",
+              "fill": {
+                "type": "gradient",
+                "gradientType": "linear",
+                "enabled": true,
+                "rotation": 90,
+                "size": {
+                  "height": 1
+                },
+                "colors": [
+                  {
+                    "color": "#E85A76",
+                    "position": 0
+                  },
+                  {
+                    "color": "#D94468",
+                    "position": 1
+                  }
+                ]
+              },
+              "cornerRadius": 14,
+              "effect": {
+                "type": "shadow",
+                "shadowType": "outer",
+                "color": "#E85A7640",
+                "offset": {
+                  "x": 0,
+                  "y": 8
+                },
+                "blur": 24
+              },
+              "padding": [
+                18,
+                32
+              ],
+              "justifyContent": "center",
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "text",
+                  "id": "LEaFX",
+                  "name": "ctaText",
+                  "fill": "#FFFFFF",
+                  "content": "Подобрать программу на ягодицы",
+                  "fontFamily": "DM Sans",
+                  "fontSize": 17,
+                  "fontWeight": "600",
+                  "letterSpacing": 0.2
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "id": "L9iFn",
+              "name": "Helper Text",
+              "fill": "#6B6B70",
+              "textGrowth": "fixed-width",
+              "width": "fill_container",
+              "content": "Видимый результат · Программа под твой уровень",
+              "textAlign": "center",
+              "fontFamily": "DM Sans",
+              "fontSize": 13,
+              "fontWeight": "normal"
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "36Cag",
+          "x": 0,
+          "y": 0,
+          "name": "Top Gradient",
+          "enabled": false,
+          "width": 390,
+          "height": 120,
+          "fill": {
+            "type": "gradient",
+            "gradientType": "linear",
+            "enabled": true,
+            "rotation": 0,
+            "size": {
+              "height": 1
+            },
+            "colors": [
+              {
+                "color": "#0B0B0E99",
+                "position": 0
+              },
+              {
+                "color": "#0B0B0E00",
+                "position": 1
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "type": "frame",
+      "id": "EehtL",
+      "x": 1380,
+      "y": 1280,
+      "name": "Hero — Восстановление после родов",
+      "width": 390,
+      "height": 844,
+      "fill": "#0B0B0E",
+      "layout": "none",
+      "children": [
+        {
+          "type": "frame",
+          "id": "LNxHU",
+          "x": 0,
+          "y": 0,
+          "name": "Gradient Overlay",
+          "width": 390,
+          "height": 520,
+          "fill": {
+            "type": "gradient",
+            "gradientType": "linear",
+            "enabled": true,
+            "rotation": 180,
+            "size": {
+              "height": 1
+            },
+            "colors": [
+              {
+                "color": "#0B0B0E00",
+                "position": 0
+              },
+              {
+                "color": "#0B0B0E99",
+                "position": 0.5
+              },
+              {
+                "color": "#0B0B0EFF",
+                "position": 1
+              }
+            ]
+          }
+        },
+        {
+          "type": "frame",
+          "id": "vXc3Q",
+          "x": 0,
+          "y": 0,
+          "name": "Hero BG",
+          "width": 390,
+          "height": 520,
+          "fill": {
+            "type": "image",
+            "enabled": true,
+            "url": "./images/generated-1773766390106.png",
+            "mode": "fill"
+          }
+        },
+        {
+          "type": "frame",
+          "id": "cdkHa",
+          "x": 0,
+          "y": 320,
+          "name": "Content",
+          "width": 390,
+          "layout": "vertical",
+          "gap": 24,
+          "padding": [
+            0,
+            24,
+            32,
+            24
+          ],
+          "children": [
+            {
+              "type": "frame",
+              "id": "69rMe",
+              "name": "Badge",
+              "fill": "#E85A7618",
+              "cornerRadius": 100,
+              "gap": 6,
+              "padding": [
+                6,
+                14
+              ],
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "ellipse",
+                  "id": "WpFOD",
+                  "name": "badgeDot",
+                  "fill": "#E85A76",
+                  "width": 6,
+                  "height": 6
+                },
+                {
+                  "type": "text",
+                  "id": "zz7NN",
+                  "name": "badgeText",
+                  "fill": "#E85A76",
+                  "content": "Подбор за 30 секунд",
+                  "fontFamily": "DM Sans",
+                  "fontSize": 12,
+                  "fontWeight": "600",
+                  "letterSpacing": 0.3
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "id": "XLzFa",
+              "name": "Headline",
+              "fill": "#FAFAF9",
+              "textGrowth": "fixed-width",
+              "width": "fill_container",
+              "content": "Вернись в форму после родов — бережно и в своём темпе",
+              "lineHeight": 1.2,
+              "fontFamily": "Fraunces",
+              "fontSize": 28,
+              "fontWeight": "600",
+              "letterSpacing": -0.5
+            },
+            {
+              "type": "text",
+              "id": "Q5KHx",
+              "name": "Subheadline",
+              "fill": "#A0A0A8",
+              "textGrowth": "fixed-width",
+              "width": "fill_container",
+              "content": "Восстановление тазового дна, осанки и тонуса — программы от 10 минут дома",
+              "lineHeight": 1.5,
+              "fontFamily": "DM Sans",
+              "fontSize": 16,
+              "fontWeight": "normal"
+            },
+            {
+              "type": "frame",
+              "id": "nltxo",
+              "name": "Stats Row",
+              "width": "fill_container",
+              "justifyContent": "space_between",
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "Qe8vD",
+                  "name": "Stat 1",
+                  "width": "fill_container",
+                  "layout": "vertical",
+                  "gap": 4,
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "XeZQ7",
+                      "name": "stat1val",
+                      "fill": "#FAFAF9",
+                      "content": "580 000",
+                      "fontFamily": "DM Sans",
+                      "fontSize": 24,
+                      "fontWeight": "700",
+                      "letterSpacing": -0.8
+                    },
+                    {
+                      "type": "text",
+                      "id": "a28Kp",
+                      "name": "stat1label",
+                      "fill": "#6B6B70",
+                      "content": "девушек уже\nтренируются",
+                      "lineHeight": 1.4,
+                      "textAlign": "center",
+                      "fontFamily": "DM Sans",
+                      "fontSize": 12,
+                      "fontWeight": "500"
+                    }
+                  ]
+                },
+                {
+                  "type": "rectangle",
+                  "id": "Mlpk7",
+                  "name": "Divider 1",
+                  "fill": "#2A2A2E",
+                  "width": 1,
+                  "height": 40
+                },
+                {
+                  "type": "frame",
+                  "id": "fI75B",
+                  "name": "Stat 2",
+                  "width": "fill_container",
+                  "layout": "vertical",
+                  "gap": 4,
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "X6b84",
+                      "name": "stat2val",
+                      "fill": "#FAFAF9",
+                      "content": "16",
+                      "fontFamily": "DM Sans",
+                      "fontSize": 24,
+                      "fontWeight": "700",
+                      "letterSpacing": -0.8
+                    },
+                    {
+                      "type": "text",
+                      "id": "6qscB",
+                      "name": "stat2label",
+                      "fill": "#6B6B70",
+                      "content": "программ",
+                      "lineHeight": 1.4,
+                      "textAlign": "center",
+                      "fontFamily": "DM Sans",
+                      "fontSize": 12,
+                      "fontWeight": "500"
+                    }
+                  ]
+                },
+                {
+                  "type": "rectangle",
+                  "id": "Is6bP",
+                  "name": "Divider 2",
+                  "fill": "#2A2A2E",
+                  "width": 1,
+                  "height": 40
+                },
+                {
+                  "type": "frame",
+                  "id": "SBQBY",
+                  "name": "Stat 3",
+                  "width": "fill_container",
+                  "layout": "vertical",
+                  "gap": 4,
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "zOeoJ",
+                      "name": "stat3val",
+                      "fill": "#FAFAF9",
+                      "content": "480+",
+                      "fontFamily": "DM Sans",
+                      "fontSize": 24,
+                      "fontWeight": "700",
+                      "letterSpacing": -0.8
+                    },
+                    {
+                      "type": "text",
+                      "id": "66FCt",
+                      "name": "stat3label",
+                      "fill": "#6B6B70",
+                      "content": "тренировок",
+                      "lineHeight": 1.4,
+                      "textAlign": "center",
+                      "fontFamily": "DM Sans",
+                      "fontSize": 12,
+                      "fontWeight": "500"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "I0ZiL",
+              "name": "CTA Button",
+              "width": "fill_container",
+              "fill": {
+                "type": "gradient",
+                "gradientType": "linear",
+                "enabled": true,
+                "rotation": 90,
+                "size": {
+                  "height": 1
+                },
+                "colors": [
+                  {
+                    "color": "#E85A76",
+                    "position": 0
+                  },
+                  {
+                    "color": "#D94468",
+                    "position": 1
+                  }
+                ]
+              },
+              "cornerRadius": 14,
+              "effect": {
+                "type": "shadow",
+                "shadowType": "outer",
+                "color": "#E85A7640",
+                "offset": {
+                  "x": 0,
+                  "y": 8
+                },
+                "blur": 24
+              },
+              "padding": [
+                18,
+                32
+              ],
+              "justifyContent": "center",
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "text",
+                  "id": "fk9D5",
+                  "name": "ctaText",
+                  "fill": "#FFFFFF",
+                  "content": "Подобрать программу восстановления",
+                  "fontFamily": "DM Sans",
+                  "fontSize": 17,
+                  "fontWeight": "600",
+                  "letterSpacing": 0.2
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "id": "94BH3",
+              "name": "Helper Text",
+              "fill": "#6B6B70",
+              "textGrowth": "fixed-width",
+              "width": "fill_container",
+              "content": "Безопасно для кормящих · Мягкий старт",
+              "textAlign": "center",
+              "fontFamily": "DM Sans",
+              "fontSize": 13,
+              "fontWeight": "normal"
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "4X3tV",
+          "x": 0,
+          "y": 0,
+          "name": "Top Gradient",
+          "enabled": false,
+          "width": 390,
+          "height": 120,
+          "fill": {
+            "type": "gradient",
+            "gradientType": "linear",
+            "enabled": true,
+            "rotation": 0,
+            "size": {
+              "height": 1
+            },
+            "colors": [
+              {
+                "color": "#0B0B0E99",
+                "position": 0
+              },
+              {
+                "color": "#0B0B0E00",
+                "position": 1
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "type": "frame",
+      "id": "UKs8y",
+      "x": 460,
+      "y": 220,
+      "name": "Quiz — Step 1",
+      "width": 390,
+      "height": 844,
+      "fill": "#0B0B0E",
+      "layout": "none",
+      "children": [
+        {
+          "type": "frame",
+          "id": "qFbnS",
+          "x": 0,
+          "y": 0,
+          "name": "Wrapper",
+          "width": 390,
+          "height": 844,
+          "layout": "vertical",
+          "gap": 28,
+          "padding": [
+            56,
+            24,
+            32,
+            24
+          ],
+          "children": [
+            {
+              "type": "frame",
+              "id": "ijZYB",
+              "name": "Top Bar",
+              "width": "fill_container",
+              "layout": "vertical",
+              "gap": 16,
+              "children": [
+                {
+                  "type": "text",
+                  "id": "eABk5",
+                  "name": "stepLabel",
+                  "fill": "#6B6B70",
+                  "textGrowth": "fixed-width",
+                  "width": "fill_container",
+                  "content": "Шаг 1 из 3",
+                  "textAlign": "center",
+                  "fontFamily": "DM Sans",
+                  "fontSize": 13,
+                  "fontWeight": "500"
+                },
+                {
+                  "type": "frame",
+                  "id": "1IgvR",
+                  "name": "Progress BG",
+                  "width": "fill_container",
+                  "height": 4,
+                  "fill": "#1A1A1E",
+                  "cornerRadius": 2,
+                  "children": [
+                    {
+                      "type": "rectangle",
+                      "cornerRadius": 2,
+                      "id": "EGtN1",
+                      "name": "Progress Fill",
+                      "fill": {
+                        "type": "gradient",
+                        "gradientType": "linear",
+                        "enabled": true,
+                        "rotation": 90,
+                        "size": {
+                          "height": 1
+                        },
+                        "colors": [
+                          {
+                            "color": "#E85A76",
+                            "position": 0
+                          },
+                          {
+                            "color": "#D94468",
+                            "position": 1
+                          }
+                        ]
+                      },
+                      "width": 114,
+                      "height": 4
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "vAOZH",
+              "name": "Question Block",
+              "width": "fill_container",
+              "layout": "vertical",
+              "gap": 8,
+              "children": [
+                {
+                  "type": "text",
+                  "id": "vecTT",
+                  "name": "question",
+                  "fill": "#FAFAF9",
+                  "textGrowth": "fixed-width",
+                  "width": "fill_container",
+                  "content": "Какая у тебя цель?",
+                  "textAlign": "center",
+                  "fontFamily": "Fraunces",
+                  "fontSize": 26,
+                  "fontWeight": "600",
+                  "letterSpacing": -0.5
+                },
+                {
+                  "type": "text",
+                  "id": "NW01q",
+                  "name": "questionSub",
+                  "fill": "#6B6B70",
+                  "textGrowth": "fixed-width",
+                  "width": "fill_container",
+                  "content": "Выбери одну, чтобы мы подобрали программу",
+                  "textAlign": "center",
+                  "fontFamily": "DM Sans",
+                  "fontSize": 14,
+                  "fontWeight": "normal"
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "rzW4O",
+              "name": "Cards Grid",
+              "width": "fill_container",
+              "layout": "vertical",
+              "gap": 12,
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "dd5oK",
+                  "name": "Row 1",
+                  "width": "fill_container",
+                  "gap": 12,
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "IShI2",
+                      "name": "Card Похудение",
+                      "width": "fill_container",
+                      "fill": "#16161A",
+                      "cornerRadius": 16,
+                      "stroke": {
+                        "align": "inside",
+                        "thickness": 1.5,
+                        "fill": "#2A2A2E"
+                      },
+                      "layout": "vertical",
+                      "gap": 10,
+                      "padding": [
+                        20,
+                        16
+                      ],
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "boMEw",
+                          "name": "card1icon",
+                          "content": "🔥",
+                          "fontFamily": "Inter",
+                          "fontSize": 32,
+                          "fontWeight": "normal"
+                        },
+                        {
+                          "type": "text",
+                          "id": "XZ8zO",
+                          "name": "card1title",
+                          "fill": "#FAFAF9",
+                          "content": "Похудение",
+                          "textAlign": "center",
+                          "fontFamily": "DM Sans",
+                          "fontSize": 15,
+                          "fontWeight": "600"
+                        },
+                        {
+                          "type": "text",
+                          "id": "kzBF9",
+                          "name": "card1desc",
+                          "fill": "#6B6B70",
+                          "content": "Сбросить лишнее\nи подтянуть тело",
+                          "lineHeight": 1.4,
+                          "textAlign": "center",
+                          "fontFamily": "DM Sans",
+                          "fontSize": 12,
+                          "fontWeight": "normal"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "sUjZs",
+                      "name": "Card Ягодицы",
+                      "width": "fill_container",
+                      "fill": "#16161A",
+                      "cornerRadius": 16,
+                      "stroke": {
+                        "align": "inside",
+                        "thickness": 1.5,
+                        "fill": "#E85A76"
+                      },
+                      "layout": "vertical",
+                      "gap": 10,
+                      "padding": [
+                        20,
+                        16
+                      ],
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "f9y3q",
+                          "name": "card2icon",
+                          "content": "🍑",
+                          "fontFamily": "Inter",
+                          "fontSize": 32,
+                          "fontWeight": "normal"
+                        },
+                        {
+                          "type": "text",
+                          "id": "vmRbj",
+                          "name": "card2title",
+                          "fill": "#FAFAF9",
+                          "content": "Ягодицы",
+                          "textAlign": "center",
+                          "fontFamily": "DM Sans",
+                          "fontSize": 15,
+                          "fontWeight": "600"
+                        },
+                        {
+                          "type": "text",
+                          "id": "qdpoc",
+                          "name": "card2desc",
+                          "fill": "#6B6B70",
+                          "content": "Округлить и\nприподнять",
+                          "lineHeight": 1.4,
+                          "textAlign": "center",
+                          "fontFamily": "DM Sans",
+                          "fontSize": 12,
+                          "fontWeight": "normal"
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "IDXM8",
+                  "name": "Row 2",
+                  "width": "fill_container",
+                  "gap": 12,
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "5ks24",
+                      "name": "Card Пресс",
+                      "width": "fill_container",
+                      "fill": "#16161A",
+                      "cornerRadius": 16,
+                      "stroke": {
+                        "align": "inside",
+                        "thickness": 1.5,
+                        "fill": "#2A2A2E"
+                      },
+                      "layout": "vertical",
+                      "gap": 10,
+                      "padding": [
+                        20,
+                        16
+                      ],
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "H1u8t",
+                          "name": "card3icon",
+                          "content": "💪",
+                          "fontFamily": "Inter",
+                          "fontSize": 32,
+                          "fontWeight": "normal"
+                        },
+                        {
+                          "type": "text",
+                          "id": "RDxG2",
+                          "name": "card3title",
+                          "fill": "#FAFAF9",
+                          "content": "Плоский пресс",
+                          "textAlign": "center",
+                          "fontFamily": "DM Sans",
+                          "fontSize": 15,
+                          "fontWeight": "600"
+                        },
+                        {
+                          "type": "text",
+                          "id": "Xuc9E",
+                          "name": "card3desc",
+                          "fill": "#6B6B70",
+                          "content": "Убрать живот\nи укрепить кор",
+                          "lineHeight": 1.4,
+                          "textAlign": "center",
+                          "fontFamily": "DM Sans",
+                          "fontSize": 12,
+                          "fontWeight": "normal"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "GRGsb",
+                      "name": "Card Восстановление",
+                      "width": "fill_container",
+                      "fill": "#16161A",
+                      "cornerRadius": 16,
+                      "stroke": {
+                        "align": "inside",
+                        "thickness": 1.5,
+                        "fill": "#2A2A2E"
+                      },
+                      "layout": "vertical",
+                      "gap": 10,
+                      "padding": [
+                        20,
+                        16
+                      ],
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "uQsXD",
+                          "name": "card4icon",
+                          "content": "🌿",
+                          "fontFamily": "Inter",
+                          "fontSize": 32,
+                          "fontWeight": "normal"
+                        },
+                        {
+                          "type": "text",
+                          "id": "c9REE",
+                          "name": "card4title",
+                          "fill": "#FAFAF9",
+                          "content": "Восстановление",
+                          "textAlign": "center",
+                          "fontFamily": "DM Sans",
+                          "fontSize": 15,
+                          "fontWeight": "600"
+                        },
+                        {
+                          "type": "text",
+                          "id": "32JN3",
+                          "name": "card4desc",
+                          "fill": "#6B6B70",
+                          "content": "После родов,\nбережно и мягко",
+                          "lineHeight": 1.4,
+                          "textAlign": "center",
+                          "fontFamily": "DM Sans",
+                          "fontSize": 12,
+                          "fontWeight": "normal"
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "BD082",
+              "name": "Spacer",
+              "width": "fill_container",
+              "height": "fill_container"
+            },
+            {
+              "type": "frame",
+              "id": "gZs3N",
+              "name": "CTA Button",
+              "width": "fill_container",
+              "fill": {
+                "type": "gradient",
+                "gradientType": "linear",
+                "enabled": true,
+                "rotation": 90,
+                "size": {
+                  "height": 1
+                },
+                "colors": [
+                  {
+                    "color": "#E85A76",
+                    "position": 0
+                  },
+                  {
+                    "color": "#D94468",
+                    "position": 1
+                  }
+                ]
+              },
+              "cornerRadius": 14,
+              "effect": {
+                "type": "shadow",
+                "shadowType": "outer",
+                "color": "#E85A7640",
+                "offset": {
+                  "x": 0,
+                  "y": 8
+                },
+                "blur": 24
+              },
+              "padding": [
+                18,
+                32
+              ],
+              "justifyContent": "center",
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "text",
+                  "id": "mZAt8",
+                  "name": "ctaText",
+                  "fill": "#FFFFFF",
+                  "content": "Далее",
+                  "fontFamily": "DM Sans",
+                  "fontSize": 17,
+                  "fontWeight": "600"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "frame",
+      "id": "9og7W",
+      "x": 920,
+      "y": 220,
+      "name": "Quiz — Step 2",
+      "width": 390,
+      "height": 844,
+      "fill": "#0B0B0E",
+      "layout": "none",
+      "children": [
+        {
+          "type": "frame",
+          "id": "4RP5A",
+          "x": 0,
+          "y": 0,
+          "name": "Wrapper",
+          "width": 390,
+          "height": 844,
+          "layout": "vertical",
+          "gap": 28,
+          "padding": [
+            56,
+            24,
+            32,
+            24
+          ],
+          "children": [
+            {
+              "type": "frame",
+              "id": "usJGP",
+              "name": "Top Bar",
+              "width": "fill_container",
+              "layout": "vertical",
+              "gap": 16,
+              "children": [
+                {
+                  "type": "text",
+                  "id": "m2j9p",
+                  "name": "step2label",
+                  "fill": "#6B6B70",
+                  "textGrowth": "fixed-width",
+                  "width": "fill_container",
+                  "content": "Шаг 2 из 3",
+                  "textAlign": "center",
+                  "fontFamily": "DM Sans",
+                  "fontSize": 13,
+                  "fontWeight": "500"
+                },
+                {
+                  "type": "frame",
+                  "id": "yrTjn",
+                  "name": "Progress BG",
+                  "width": "fill_container",
+                  "height": 4,
+                  "fill": "#1A1A1E",
+                  "cornerRadius": 2,
+                  "children": [
+                    {
+                      "type": "rectangle",
+                      "cornerRadius": 2,
+                      "id": "Yewjf",
+                      "name": "Progress Fill",
+                      "fill": {
+                        "type": "gradient",
+                        "gradientType": "linear",
+                        "enabled": true,
+                        "rotation": 90,
+                        "size": {
+                          "height": 1
+                        },
+                        "colors": [
+                          {
+                            "color": "#E85A76",
+                            "position": 0
+                          },
+                          {
+                            "color": "#D94468",
+                            "position": 1
+                          }
+                        ]
+                      },
+                      "width": 228,
+                      "height": 4
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "IQzGL",
+              "name": "Question Block",
+              "width": "fill_container",
+              "layout": "vertical",
+              "gap": 8,
+              "children": [
+                {
+                  "type": "text",
+                  "id": "zWnyY",
+                  "name": "q2text",
+                  "fill": "#FAFAF9",
+                  "textGrowth": "fixed-width",
+                  "width": "fill_container",
+                  "content": "Какой у тебя уровень?",
+                  "textAlign": "center",
+                  "fontFamily": "Fraunces",
+                  "fontSize": 26,
+                  "fontWeight": "600",
+                  "letterSpacing": -0.5
+                },
+                {
+                  "type": "text",
+                  "id": "x1Wsx",
+                  "name": "q2sub",
+                  "fill": "#6B6B70",
+                  "textGrowth": "fixed-width",
+                  "width": "fill_container",
+                  "content": "Подберём нагрузку под тебя",
+                  "textAlign": "center",
+                  "fontFamily": "DM Sans",
+                  "fontSize": 14,
+                  "fontWeight": "normal"
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "x5rlF",
+              "name": "Cards Stack",
+              "width": "fill_container",
+              "layout": "vertical",
+              "gap": 12,
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "x64tm",
+                  "name": "Card Новичок",
+                  "width": "fill_container",
+                  "fill": "#16161A",
+                  "cornerRadius": 16,
+                  "stroke": {
+                    "align": "inside",
+                    "thickness": 1.5,
+                    "fill": "#2A2A2E"
+                  },
+                  "gap": 16,
+                  "padding": 20,
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "steYg",
+                      "name": "c2aIcon",
+                      "content": "🌱",
+                      "fontFamily": "Inter",
+                      "fontSize": 32,
+                      "fontWeight": "normal"
+                    },
+                    {
+                      "type": "frame",
+                      "id": "Tbq6s",
+                      "name": "c2aText",
+                      "width": "fill_container",
+                      "layout": "vertical",
+                      "gap": 4,
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "Bzdll",
+                          "name": "c2aTitle",
+                          "fill": "#FAFAF9",
+                          "content": "Новичок",
+                          "fontFamily": "DM Sans",
+                          "fontSize": 16,
+                          "fontWeight": "600"
+                        },
+                        {
+                          "type": "text",
+                          "id": "QfrAx",
+                          "name": "c2aDesc",
+                          "fill": "#6B6B70",
+                          "textGrowth": "fixed-width",
+                          "width": "fill_container",
+                          "content": "Никогда не тренировалась или был большой перерыв",
+                          "lineHeight": 1.4,
+                          "fontFamily": "DM Sans",
+                          "fontSize": 13,
+                          "fontWeight": "normal"
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "NHGYn",
+                  "name": "Card Средний",
+                  "width": "fill_container",
+                  "fill": "#16161A",
+                  "cornerRadius": 16,
+                  "stroke": {
+                    "align": "inside",
+                    "thickness": 1.5,
+                    "fill": "#E85A76"
+                  },
+                  "gap": 16,
+                  "padding": 20,
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "XuwH2",
+                      "name": "c2bIcon",
+                      "content": "⚡",
+                      "fontFamily": "Inter",
+                      "fontSize": 32,
+                      "fontWeight": "normal"
+                    },
+                    {
+                      "type": "frame",
+                      "id": "EKwls",
+                      "name": "c2bText",
+                      "width": "fill_container",
+                      "layout": "vertical",
+                      "gap": 4,
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "5Rby2",
+                          "name": "c2bTitle",
+                          "fill": "#FAFAF9",
+                          "content": "Средний",
+                          "fontFamily": "DM Sans",
+                          "fontSize": 16,
+                          "fontWeight": "600"
+                        },
+                        {
+                          "type": "text",
+                          "id": "7AWMj",
+                          "name": "c2bDesc",
+                          "fill": "#6B6B70",
+                          "textGrowth": "fixed-width",
+                          "width": "fill_container",
+                          "content": "Тренируюсь иногда, но без системы",
+                          "lineHeight": 1.4,
+                          "fontFamily": "DM Sans",
+                          "fontSize": 13,
+                          "fontWeight": "normal"
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "Xe9zc",
+                  "name": "Card Продвинутый",
+                  "width": "fill_container",
+                  "fill": "#16161A",
+                  "cornerRadius": 16,
+                  "stroke": {
+                    "align": "inside",
+                    "thickness": 1.5,
+                    "fill": "#2A2A2E"
+                  },
+                  "gap": 16,
+                  "padding": 20,
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "vPCag",
+                      "name": "c2cIcon",
+                      "content": "🔥",
+                      "fontFamily": "Inter",
+                      "fontSize": 32,
+                      "fontWeight": "normal"
+                    },
+                    {
+                      "type": "frame",
+                      "id": "YRdtf",
+                      "name": "c2cText",
+                      "width": "fill_container",
+                      "layout": "vertical",
+                      "gap": 4,
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "oU3Qh",
+                          "name": "c2cTitle",
+                          "fill": "#FAFAF9",
+                          "content": "Продвинутый",
+                          "fontFamily": "DM Sans",
+                          "fontSize": 16,
+                          "fontWeight": "600"
+                        },
+                        {
+                          "type": "text",
+                          "id": "DWwMh",
+                          "name": "c2cDesc",
+                          "fill": "#6B6B70",
+                          "textGrowth": "fixed-width",
+                          "width": "fill_container",
+                          "content": "Регулярные тренировки, хочу выйти на новый уровень",
+                          "lineHeight": 1.4,
+                          "fontFamily": "DM Sans",
+                          "fontSize": 13,
+                          "fontWeight": "normal"
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "zGOfq",
+              "name": "Spacer",
+              "width": "fill_container",
+              "height": "fill_container"
+            },
+            {
+              "type": "frame",
+              "id": "i876R",
+              "name": "CTA Button",
+              "width": "fill_container",
+              "fill": {
+                "type": "gradient",
+                "gradientType": "linear",
+                "enabled": true,
+                "rotation": 90,
+                "size": {
+                  "height": 1
+                },
+                "colors": [
+                  {
+                    "color": "#E85A76",
+                    "position": 0
+                  },
+                  {
+                    "color": "#D94468",
+                    "position": 1
+                  }
+                ]
+              },
+              "cornerRadius": 14,
+              "effect": {
+                "type": "shadow",
+                "shadowType": "outer",
+                "color": "#E85A7640",
+                "offset": {
+                  "x": 0,
+                  "y": 8
+                },
+                "blur": 24
+              },
+              "padding": [
+                18,
+                32
+              ],
+              "justifyContent": "center",
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "text",
+                  "id": "FWilj",
+                  "name": "cta2text",
+                  "fill": "#FFFFFF",
+                  "content": "Далее",
+                  "fontFamily": "DM Sans",
+                  "fontSize": 17,
+                  "fontWeight": "600"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "frame",
+      "id": "OE8kg",
+      "x": 1380,
+      "y": 220,
+      "name": "Quiz — Step 3",
+      "width": 390,
+      "height": 844,
+      "fill": "#0B0B0E",
+      "layout": "none",
+      "children": [
+        {
+          "type": "frame",
+          "id": "UUEAH",
+          "x": 0,
+          "y": 0,
+          "name": "Wrapper",
+          "width": 390,
+          "height": 844,
+          "layout": "vertical",
+          "gap": 28,
+          "padding": [
+            56,
+            24,
+            32,
+            24
+          ],
+          "children": [
+            {
+              "type": "frame",
+              "id": "zTiP6",
+              "name": "Top Bar",
+              "width": "fill_container",
+              "layout": "vertical",
+              "gap": 16,
+              "children": [
+                {
+                  "type": "text",
+                  "id": "LKK7n",
+                  "name": "step3label",
+                  "fill": "#6B6B70",
+                  "textGrowth": "fixed-width",
+                  "width": "fill_container",
+                  "content": "Шаг 3 из 3",
+                  "textAlign": "center",
+                  "fontFamily": "DM Sans",
+                  "fontSize": 13,
+                  "fontWeight": "500"
+                },
+                {
+                  "type": "frame",
+                  "id": "rL5cB",
+                  "name": "Progress BG",
+                  "width": "fill_container",
+                  "height": 4,
+                  "fill": "#1A1A1E",
+                  "cornerRadius": 2,
+                  "children": [
+                    {
+                      "type": "rectangle",
+                      "cornerRadius": 2,
+                      "id": "Pa2S0",
+                      "name": "Progress Fill",
+                      "fill": {
+                        "type": "gradient",
+                        "gradientType": "linear",
+                        "enabled": true,
+                        "rotation": 90,
+                        "size": {
+                          "height": 1
+                        },
+                        "colors": [
+                          {
+                            "color": "#E85A76",
+                            "position": 0
+                          },
+                          {
+                            "color": "#D94468",
+                            "position": 1
+                          }
+                        ]
+                      },
+                      "width": 342,
+                      "height": 4
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "m7NK0",
+              "name": "Question Block",
+              "width": "fill_container",
+              "layout": "vertical",
+              "gap": 8,
+              "children": [
+                {
+                  "type": "text",
+                  "id": "NYdsm",
+                  "name": "q3text",
+                  "fill": "#FAFAF9",
+                  "textGrowth": "fixed-width",
+                  "width": "fill_container",
+                  "content": "Сколько минут в день\nготова тренироваться?",
+                  "lineHeight": 1.2,
+                  "textAlign": "center",
+                  "fontFamily": "Fraunces",
+                  "fontSize": 26,
+                  "fontWeight": "600",
+                  "letterSpacing": -0.5
+                },
+                {
+                  "type": "text",
+                  "id": "ZAapJ",
+                  "name": "q3sub",
+                  "fill": "#6B6B70",
+                  "textGrowth": "fixed-width",
+                  "width": "fill_container",
+                  "content": "Любое время подходит — мы адаптируем план",
+                  "textAlign": "center",
+                  "fontFamily": "DM Sans",
+                  "fontSize": 14,
+                  "fontWeight": "normal"
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "7AfAW",
+              "name": "Cards Stack",
+              "width": "fill_container",
+              "layout": "vertical",
+              "gap": 12,
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "RI2YT",
+                  "name": "Card 15 min",
+                  "width": "fill_container",
+                  "fill": "#16161A",
+                  "cornerRadius": 16,
+                  "stroke": {
+                    "align": "inside",
+                    "thickness": 1.5,
+                    "fill": "#2A2A2E"
+                  },
+                  "gap": 16,
+                  "padding": 20,
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "B0SLK",
+                      "name": "t1icon",
+                      "content": "⏰",
+                      "fontFamily": "Inter",
+                      "fontSize": 32,
+                      "fontWeight": "normal"
+                    },
+                    {
+                      "type": "frame",
+                      "id": "Fyvpz",
+                      "name": "t1body",
+                      "width": "fill_container",
+                      "layout": "vertical",
+                      "gap": 4,
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "knoLr",
+                          "name": "t1title",
+                          "fill": "#FAFAF9",
+                          "content": "15 минут",
+                          "fontFamily": "DM Sans",
+                          "fontSize": 16,
+                          "fontWeight": "600"
+                        },
+                        {
+                          "type": "text",
+                          "id": "IpxPe",
+                          "name": "t1desc",
+                          "fill": "#6B6B70",
+                          "textGrowth": "fixed-width",
+                          "width": "fill_container",
+                          "content": "Быстро и эффективно — идеально для мам",
+                          "lineHeight": 1.4,
+                          "fontFamily": "DM Sans",
+                          "fontSize": 13,
+                          "fontWeight": "normal"
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "PU3Jj",
+                  "name": "Card 30 min",
+                  "width": "fill_container",
+                  "fill": "#16161A",
+                  "cornerRadius": 16,
+                  "stroke": {
+                    "align": "inside",
+                    "thickness": 1.5,
+                    "fill": "#E85A76"
+                  },
+                  "gap": 16,
+                  "padding": 20,
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "Q95Hg",
+                      "name": "t2icon",
+                      "content": "💪",
+                      "fontFamily": "Inter",
+                      "fontSize": 32,
+                      "fontWeight": "normal"
+                    },
+                    {
+                      "type": "frame",
+                      "id": "vgoTv",
+                      "name": "t2body",
+                      "width": "fill_container",
+                      "layout": "vertical",
+                      "gap": 4,
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "RAQCQ",
+                          "name": "t2title",
+                          "fill": "#FAFAF9",
+                          "content": "30 минут",
+                          "fontFamily": "DM Sans",
+                          "fontSize": 16,
+                          "fontWeight": "600"
+                        },
+                        {
+                          "type": "text",
+                          "id": "6c1HB",
+                          "name": "t2desc",
+                          "fill": "#6B6B70",
+                          "textGrowth": "fixed-width",
+                          "width": "fill_container",
+                          "content": "Оптимальная длительность для результата",
+                          "lineHeight": 1.4,
+                          "fontFamily": "DM Sans",
+                          "fontSize": 13,
+                          "fontWeight": "normal"
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "eFgTB",
+                  "name": "Card 45 min",
+                  "width": "fill_container",
+                  "fill": "#16161A",
+                  "cornerRadius": 16,
+                  "stroke": {
+                    "align": "inside",
+                    "thickness": 1.5,
+                    "fill": "#2A2A2E"
+                  },
+                  "gap": 16,
+                  "padding": 20,
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "rPedw",
+                      "name": "t3icon",
+                      "content": "🏋️‍♀️",
+                      "fontFamily": "Inter",
+                      "fontSize": 32,
+                      "fontWeight": "normal"
+                    },
+                    {
+                      "type": "frame",
+                      "id": "ZUhLM",
+                      "name": "t3body",
+                      "width": "fill_container",
+                      "layout": "vertical",
+                      "gap": 4,
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "YKMCk",
+                          "name": "t3title",
+                          "fill": "#FAFAF9",
+                          "content": "45+ минут",
+                          "fontFamily": "DM Sans",
+                          "fontSize": 16,
+                          "fontWeight": "600"
+                        },
+                        {
+                          "type": "text",
+                          "id": "T2gRp",
+                          "name": "t3desc",
+                          "fill": "#6B6B70",
+                          "textGrowth": "fixed-width",
+                          "width": "fill_container",
+                          "content": "Полноценная тренировка для максимального эффекта",
+                          "lineHeight": 1.4,
+                          "fontFamily": "DM Sans",
+                          "fontSize": 13,
+                          "fontWeight": "normal"
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "V3sci",
+              "name": "Spacer",
+              "width": "fill_container",
+              "height": "fill_container"
+            },
+            {
+              "type": "frame",
+              "id": "4zxHy",
+              "name": "CTA Button",
+              "width": "fill_container",
+              "fill": {
+                "type": "gradient",
+                "gradientType": "linear",
+                "enabled": true,
+                "rotation": 90,
+                "size": {
+                  "height": 1
+                },
+                "colors": [
+                  {
+                    "color": "#E85A76",
+                    "position": 0
+                  },
+                  {
+                    "color": "#D94468",
+                    "position": 1
+                  }
+                ]
+              },
+              "cornerRadius": 14,
+              "effect": {
+                "type": "shadow",
+                "shadowType": "outer",
+                "color": "#E85A7640",
+                "offset": {
+                  "x": 0,
+                  "y": 8
+                },
+                "blur": 24
+              },
+              "padding": [
+                18,
+                32
+              ],
+              "justifyContent": "center",
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "text",
+                  "id": "O7T1z",
+                  "name": "cta3text",
+                  "fill": "#FFFFFF",
+                  "content": "Получить программу",
+                  "fontFamily": "DM Sans",
+                  "fontSize": 17,
+                  "fontWeight": "600"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "frame",
+      "id": "rwdiT",
+      "x": 1840,
+      "y": 220,
+      "name": "Quiz — Result",
+      "width": 390,
+      "height": 844,
+      "fill": "#0B0B0E",
+      "layout": "none",
+      "children": [
+        {
+          "type": "frame",
+          "id": "UK7FJ",
+          "x": 0,
+          "y": 0,
+          "name": "Wrapper",
+          "width": 390,
+          "height": 844,
+          "layout": "vertical",
+          "gap": 24,
+          "padding": [
+            48,
+            24,
+            32,
+            24
+          ],
+          "children": [
+            {
+              "type": "frame",
+              "id": "f8Xhg",
+              "name": "Header",
+              "width": "fill_container",
+              "layout": "vertical",
+              "gap": 16,
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "l1Fx2",
+                  "name": "Check Circle",
+                  "width": 64,
+                  "height": 64,
+                  "fill": {
+                    "type": "gradient",
+                    "gradientType": "linear",
+                    "enabled": true,
+                    "rotation": 180,
+                    "size": {
+                      "height": 1
+                    },
+                    "colors": [
+                      {
+                        "color": "#32D583",
+                        "position": 0
+                      },
+                      {
+                        "color": "#059669",
+                        "position": 1
+                      }
+                    ]
+                  },
+                  "cornerRadius": 100,
+                  "effect": {
+                    "type": "shadow",
+                    "shadowType": "outer",
+                    "color": "#32D58344",
+                    "offset": {
+                      "x": 0,
+                      "y": 8
+                    },
+                    "blur": 28
+                  },
+                  "layout": "vertical",
+                  "justifyContent": "center",
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "fUEG6",
+                      "name": "checkMark",
+                      "fill": "#FFFFFF",
+                      "content": "✓",
+                      "fontFamily": "Inter",
+                      "fontSize": 28,
+                      "fontWeight": "700"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "b2ksn",
+                  "name": "Title Block",
+                  "width": "fill_container",
+                  "layout": "vertical",
+                  "gap": 8,
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "t6mdd",
+                      "name": "title",
+                      "fill": "#FAFAF9",
+                      "textGrowth": "fixed-width",
+                      "width": "fill_container",
+                      "content": "Твоя программа готова!",
+                      "textAlign": "center",
+                      "fontFamily": "Fraunces",
+                      "fontSize": 26,
+                      "fontWeight": "600",
+                      "letterSpacing": -0.5
+                    },
+                    {
+                      "type": "text",
+                      "id": "8GG6c",
+                      "name": "subtitle",
+                      "fill": "#6B6B70",
+                      "textGrowth": "fixed-width",
+                      "width": "fill_container",
+                      "content": "На основе твоих ответов мы составили персональный маршрут тренировок",
+                      "lineHeight": 1.5,
+                      "textAlign": "center",
+                      "fontFamily": "DM Sans",
+                      "fontSize": 14,
+                      "fontWeight": "normal"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "wrBg6",
+              "name": "Quiz Summary",
+              "width": "fill_container",
+              "fill": "#16161A",
+              "cornerRadius": 12,
+              "padding": [
+                14,
+                16
+              ],
+              "justifyContent": "space_between",
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "ePpCU",
+                  "name": "s1",
+                  "width": "fill_container",
+                  "layout": "vertical",
+                  "gap": 2,
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "PxCeN",
+                      "name": "s1label",
+                      "fill": "#6B6B70",
+                      "content": "Цель",
+                      "fontFamily": "DM Sans",
+                      "fontSize": 11,
+                      "fontWeight": "500"
+                    },
+                    {
+                      "type": "text",
+                      "id": "S0q1p",
+                      "name": "s1val",
+                      "fill": "#E85A76",
+                      "content": "Ягодицы",
+                      "fontFamily": "DM Sans",
+                      "fontSize": 13,
+                      "fontWeight": "600"
+                    }
+                  ]
+                },
+                {
+                  "type": "rectangle",
+                  "id": "i2myH",
+                  "name": "sd1",
+                  "fill": "#2A2A2E",
+                  "width": 1,
+                  "height": 28
+                },
+                {
+                  "type": "frame",
+                  "id": "l6OjI",
+                  "name": "s2",
+                  "width": "fill_container",
+                  "layout": "vertical",
+                  "gap": 2,
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "5IhZD",
+                      "name": "s2label",
+                      "fill": "#6B6B70",
+                      "content": "Уровень",
+                      "fontFamily": "DM Sans",
+                      "fontSize": 11,
+                      "fontWeight": "500"
+                    },
+                    {
+                      "type": "text",
+                      "id": "IioAd",
+                      "name": "s2val",
+                      "fill": "#E85A76",
+                      "content": "Средний",
+                      "fontFamily": "DM Sans",
+                      "fontSize": 13,
+                      "fontWeight": "600"
+                    }
+                  ]
+                },
+                {
+                  "type": "rectangle",
+                  "id": "N9E67",
+                  "name": "sd2",
+                  "fill": "#2A2A2E",
+                  "width": 1,
+                  "height": 28
+                },
+                {
+                  "type": "frame",
+                  "id": "J1FEk",
+                  "name": "s3",
+                  "width": "fill_container",
+                  "layout": "vertical",
+                  "gap": 2,
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "x84oG",
+                      "name": "s3label",
+                      "fill": "#6B6B70",
+                      "content": "Время",
+                      "fontFamily": "DM Sans",
+                      "fontSize": 11,
+                      "fontWeight": "500"
+                    },
+                    {
+                      "type": "text",
+                      "id": "DkeBq",
+                      "name": "s3val",
+                      "fill": "#E85A76",
+                      "content": "30 мин",
+                      "fontFamily": "DM Sans",
+                      "fontSize": 13,
+                      "fontWeight": "600"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "igUZ4",
+              "name": "Route Section",
+              "width": "fill_container",
+              "layout": "vertical",
+              "gap": 14,
+              "children": [
+                {
+                  "type": "text",
+                  "id": "fZoeb",
+                  "name": "routeLabel",
+                  "fill": "#6B6B70",
+                  "content": "Твой маршрут",
+                  "fontFamily": "DM Sans",
+                  "fontSize": 13,
+                  "fontWeight": "600",
+                  "letterSpacing": 0.5
+                },
+                {
+                  "type": "frame",
+                  "id": "cgxNw",
+                  "name": "Phase 1",
+                  "width": "fill_container",
+                  "fill": "#16161A",
+                  "cornerRadius": 14,
+                  "stroke": {
+                    "align": "inside",
+                    "thickness": 1,
+                    "fill": "#2A2A2E"
+                  },
+                  "gap": 14,
+                  "padding": 16,
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "hU3a9",
+                      "name": "p1num",
+                      "width": 36,
+                      "height": 36,
+                      "fill": {
+                        "type": "gradient",
+                        "gradientType": "linear",
+                        "enabled": true,
+                        "rotation": 180,
+                        "size": {
+                          "height": 1
+                        },
+                        "colors": [
+                          {
+                            "color": "#E85A76",
+                            "position": 0
+                          },
+                          {
+                            "color": "#D94468",
+                            "position": 1
+                          }
+                        ]
+                      },
+                      "cornerRadius": 100,
+                      "layout": "vertical",
+                      "justifyContent": "center",
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "m08cr",
+                          "name": "p1numT",
+                          "fill": "#FFFFFF",
+                          "content": "1",
+                          "fontFamily": "DM Sans",
+                          "fontSize": 15,
+                          "fontWeight": "700"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "SGlSO",
+                      "name": "p1body",
+                      "width": "fill_container",
+                      "layout": "vertical",
+                      "gap": 2,
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "aWNEZ",
+                          "name": "p1title",
+                          "fill": "#FAFAF9",
+                          "content": "Неделя 1–2 · Адаптация",
+                          "fontFamily": "DM Sans",
+                          "fontSize": 14,
+                          "fontWeight": "600"
+                        },
+                        {
+                          "type": "text",
+                          "id": "DfqKT",
+                          "name": "p1desc",
+                          "fill": "#6B6B70",
+                          "textGrowth": "fixed-width",
+                          "width": "fill_container",
+                          "content": "Изучаем технику, включаем ягодичные мышцы",
+                          "lineHeight": 1.4,
+                          "fontFamily": "DM Sans",
+                          "fontSize": 12,
+                          "fontWeight": "normal"
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "OciQS",
+                  "name": "Phase 2",
+                  "width": "fill_container",
+                  "fill": "#16161A",
+                  "cornerRadius": 14,
+                  "stroke": {
+                    "align": "inside",
+                    "thickness": 1,
+                    "fill": "#2A2A2E"
+                  },
+                  "gap": 14,
+                  "padding": 16,
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "EliKR",
+                      "name": "p2num",
+                      "width": 36,
+                      "height": 36,
+                      "fill": "#1A1A1E",
+                      "cornerRadius": 100,
+                      "stroke": {
+                        "align": "inside",
+                        "thickness": 1.5,
+                        "fill": "#E85A7666"
+                      },
+                      "layout": "vertical",
+                      "justifyContent": "center",
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "2oTW9",
+                          "name": "p2numT",
+                          "fill": "#E85A76",
+                          "content": "2",
+                          "fontFamily": "DM Sans",
+                          "fontSize": 15,
+                          "fontWeight": "700"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "BUXem",
+                      "name": "p2body",
+                      "width": "fill_container",
+                      "layout": "vertical",
+                      "gap": 2,
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "kAvmN",
+                          "name": "p2title",
+                          "fill": "#FAFAF9",
+                          "content": "Неделя 3–4 · Рост нагрузки",
+                          "fontFamily": "DM Sans",
+                          "fontSize": 14,
+                          "fontWeight": "600"
+                        },
+                        {
+                          "type": "text",
+                          "id": "iYjyK",
+                          "name": "p2desc",
+                          "fill": "#6B6B70",
+                          "textGrowth": "fixed-width",
+                          "width": "fill_container",
+                          "content": "Увеличиваем интенсивность, добавляем суперсеты",
+                          "lineHeight": 1.4,
+                          "fontFamily": "DM Sans",
+                          "fontSize": 12,
+                          "fontWeight": "normal"
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "EaLL7",
+                  "name": "Phase 3",
+                  "width": "fill_container",
+                  "fill": "#16161A",
+                  "cornerRadius": 14,
+                  "stroke": {
+                    "align": "inside",
+                    "thickness": 1,
+                    "fill": "#2A2A2E"
+                  },
+                  "gap": 14,
+                  "padding": 16,
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "lzRhC",
+                      "name": "p3num",
+                      "width": 36,
+                      "height": 36,
+                      "fill": "#1A1A1E",
+                      "cornerRadius": 100,
+                      "stroke": {
+                        "align": "inside",
+                        "thickness": 1.5,
+                        "fill": "#3A3A40"
+                      },
+                      "layout": "vertical",
+                      "justifyContent": "center",
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "KFHde",
+                          "name": "p3numT",
+                          "fill": "#6B6B70",
+                          "content": "3",
+                          "fontFamily": "DM Sans",
+                          "fontSize": 15,
+                          "fontWeight": "700"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "z9k0g",
+                      "name": "p3body",
+                      "width": "fill_container",
+                      "layout": "vertical",
+                      "gap": 2,
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "q6gOF",
+                          "name": "p3title",
+                          "fill": "#FAFAF9",
+                          "content": "Неделя 5–8 · Результат",
+                          "fontFamily": "DM Sans",
+                          "fontSize": 14,
+                          "fontWeight": "600"
+                        },
+                        {
+                          "type": "text",
+                          "id": "qbMl8",
+                          "name": "p3desc",
+                          "fill": "#6B6B70",
+                          "textGrowth": "fixed-width",
+                          "width": "fill_container",
+                          "content": "Закрепляем форму, выходим на стабильный прогресс",
+                          "lineHeight": 1.4,
+                          "fontFamily": "DM Sans",
+                          "fontSize": 12,
+                          "fontWeight": "normal"
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "ulbTM",
+              "name": "Spacer",
+              "width": "fill_container",
+              "height": "fill_container"
+            },
+            {
+              "type": "frame",
+              "id": "aEX0h",
+              "name": "Bottom Block",
+              "width": "fill_container",
+              "layout": "vertical",
+              "gap": 12,
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "TAEXk",
+                  "name": "CTA Button",
+                  "width": "fill_container",
+                  "fill": {
+                    "type": "gradient",
+                    "gradientType": "linear",
+                    "enabled": true,
+                    "rotation": 90,
+                    "size": {
+                      "height": 1
+                    },
+                    "colors": [
+                      {
+                        "color": "#E85A76",
+                        "position": 0
+                      },
+                      {
+                        "color": "#D94468",
+                        "position": 1
+                      }
+                    ]
+                  },
+                  "cornerRadius": 14,
+                  "effect": {
+                    "type": "shadow",
+                    "shadowType": "outer",
+                    "color": "#E85A7640",
+                    "offset": {
+                      "x": 0,
+                      "y": 8
+                    },
+                    "blur": 24
+                  },
+                  "padding": [
+                    18,
+                    32
+                  ],
+                  "justifyContent": "center",
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "Lt0ew",
+                      "name": "ctaText",
+                      "fill": "#FFFFFF",
+                      "content": "Начать тренироваться",
+                      "fontFamily": "DM Sans",
+                      "fontSize": 17,
+                      "fontWeight": "600"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "Q7Ohz",
+                  "name": "Trust Row",
+                  "width": "fill_container",
+                  "gap": 16,
+                  "justifyContent": "center",
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "595GB",
+                      "name": "trust1",
+                      "fill": "#6B6B70",
+                      "content": "Отмена в 1 клик",
+                      "fontFamily": "DM Sans",
+                      "fontSize": 12,
+                      "fontWeight": "normal"
+                    },
+                    {
+                      "type": "ellipse",
+                      "id": "ccjBA",
+                      "name": "trustDot",
+                      "fill": "#3A3A40",
+                      "width": 3,
+                      "height": 3
+                    },
+                    {
+                      "type": "text",
+                      "id": "k4PsI",
+                      "name": "trust2",
+                      "fill": "#6B6B70",
+                      "content": "от 990 ₽/мес",
+                      "fontFamily": "DM Sans",
+                      "fontSize": 12,
+                      "fontWeight": "normal"
+                    },
+                    {
+                      "type": "ellipse",
+                      "id": "t9oa9",
+                      "name": "trustDot2",
+                      "fill": "#3A3A40",
+                      "width": 3,
+                      "height": 3
+                    },
+                    {
+                      "type": "text",
+                      "id": "F576k",
+                      "name": "trust3",
+                      "fill": "#6B6B70",
+                      "content": "6 гарантий",
+                      "fontFamily": "DM Sans",
+                      "fontSize": 12,
+                      "fontWeight": "normal"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "id": "QbXwC",
+      "x": 0,
+      "y": 0,
+      "name": "Funnel Title",
+      "fill": "#FAFAF9",
+      "content": "Acquisition Funnel · Онлайн-фитнес подписка",
+      "fontFamily": "DM Sans",
+      "fontSize": 32,
+      "fontWeight": "700",
+      "letterSpacing": -0.8
+    },
+    {
+      "type": "text",
+      "id": "48z6h",
+      "x": 0,
+      "y": 46,
+      "name": "Funnel Subtitle",
+      "fill": "#6B6B70",
+      "content": "Hero → Quiz (3 шага) → Результат с маршрутом → Подписка",
+      "fontFamily": "DM Sans",
+      "fontSize": 16,
+      "fontWeight": "normal"
+    },
+    {
+      "type": "text",
+      "id": "Hmqt3",
+      "x": 0,
+      "y": 110,
+      "name": "Flow Label",
+      "fill": "#E85A76",
+      "content": "ОСНОВНОЙ FLOW",
+      "fontFamily": "DM Sans",
+      "fontSize": 11,
+      "fontWeight": "700",
+      "letterSpacing": 1.5
+    },
+    {
+      "type": "rectangle",
+      "id": "BfIru",
+      "x": 0,
+      "y": 132,
+      "name": "Flow Line",
+      "fill": "#2A2A2E",
+      "width": 2230,
+      "height": 1
+    },
+    {
+      "type": "frame",
+      "id": "g4Nrp",
+      "x": 0,
+      "y": 150,
+      "name": "Label Hero",
+      "layout": "vertical",
+      "gap": 4,
+      "children": [
+        {
+          "type": "text",
+          "id": "dJQBt",
+          "name": "lbl1tag",
+          "fill": "#E85A76",
+          "content": "STEP 0",
+          "fontFamily": "DM Sans",
+          "fontSize": 10,
+          "fontWeight": "700",
+          "letterSpacing": 1
+        },
+        {
+          "type": "text",
+          "id": "fAiYR",
+          "name": "lbl1name",
+          "fill": "#FAFAF9",
+          "content": "Hero-преленд",
+          "fontFamily": "DM Sans",
+          "fontSize": 14,
+          "fontWeight": "600"
+        },
+        {
+          "type": "text",
+          "id": "XVOYU",
+          "name": "lbl1metric",
+          "fill": "#6B6B70",
+          "content": "100% трафика",
+          "fontFamily": "DM Sans",
+          "fontSize": 12,
+          "fontWeight": "normal"
+        }
+      ]
+    },
+    {
+      "type": "frame",
+      "id": "b5Vnf",
+      "x": 460,
+      "y": 150,
+      "name": "Label Quiz 1",
+      "layout": "vertical",
+      "gap": 4,
+      "children": [
+        {
+          "type": "text",
+          "id": "N1rMY",
+          "name": "lbl2tag",
+          "fill": "#E85A76",
+          "content": "STEP 1",
+          "fontFamily": "DM Sans",
+          "fontSize": 10,
+          "fontWeight": "700",
+          "letterSpacing": 1
+        },
+        {
+          "type": "text",
+          "id": "7E57k",
+          "name": "lbl2name",
+          "fill": "#FAFAF9",
+          "content": "Квиз · Цель",
+          "fontFamily": "DM Sans",
+          "fontSize": 14,
+          "fontWeight": "600"
+        },
+        {
+          "type": "text",
+          "id": "bue0F",
+          "name": "lbl2metric",
+          "fill": "#6B6B70",
+          "content": "~65% CTR с hero",
+          "fontFamily": "DM Sans",
+          "fontSize": 12,
+          "fontWeight": "normal"
+        }
+      ]
+    },
+    {
+      "type": "frame",
+      "id": "pue6z",
+      "x": 920,
+      "y": 150,
+      "name": "Label Quiz 2",
+      "layout": "vertical",
+      "gap": 4,
+      "children": [
+        {
+          "type": "text",
+          "id": "KLxZN",
+          "name": "lbl3tag",
+          "fill": "#E85A76",
+          "content": "STEP 2",
+          "fontFamily": "DM Sans",
+          "fontSize": 10,
+          "fontWeight": "700",
+          "letterSpacing": 1
+        },
+        {
+          "type": "text",
+          "id": "fu9t9",
+          "name": "lbl3name",
+          "fill": "#FAFAF9",
+          "content": "Квиз · Уровень",
+          "fontFamily": "DM Sans",
+          "fontSize": 14,
+          "fontWeight": "600"
+        },
+        {
+          "type": "text",
+          "id": "mjSjl",
+          "name": "lbl3metric",
+          "fill": "#6B6B70",
+          "content": "~88% completion",
+          "fontFamily": "DM Sans",
+          "fontSize": 12,
+          "fontWeight": "normal"
+        }
+      ]
+    },
+    {
+      "type": "frame",
+      "id": "OZUhx",
+      "x": 1380,
+      "y": 150,
+      "name": "Label Quiz 3",
+      "layout": "vertical",
+      "gap": 4,
+      "children": [
+        {
+          "type": "text",
+          "id": "NhCKq",
+          "name": "lbl4tag",
+          "fill": "#E85A76",
+          "content": "STEP 3",
+          "fontFamily": "DM Sans",
+          "fontSize": 10,
+          "fontWeight": "700",
+          "letterSpacing": 1
+        },
+        {
+          "type": "text",
+          "id": "XQ4oS",
+          "name": "lbl4name",
+          "fill": "#FAFAF9",
+          "content": "Квиз · Время",
+          "fontFamily": "DM Sans",
+          "fontSize": 14,
+          "fontWeight": "600"
+        },
+        {
+          "type": "text",
+          "id": "a75WU",
+          "name": "lbl4metric",
+          "fill": "#6B6B70",
+          "content": "~92% completion",
+          "fontFamily": "DM Sans",
+          "fontSize": 12,
+          "fontWeight": "normal"
+        }
+      ]
+    },
+    {
+      "type": "frame",
+      "id": "eXEys",
+      "x": 1840,
+      "y": 150,
+      "name": "Label Result",
+      "layout": "vertical",
+      "gap": 4,
+      "children": [
+        {
+          "type": "text",
+          "id": "kLFA5",
+          "name": "lbl5tag",
+          "fill": "#32D583",
+          "content": "RESULT",
+          "fontFamily": "DM Sans",
+          "fontSize": 10,
+          "fontWeight": "700",
+          "letterSpacing": 1
+        },
+        {
+          "type": "text",
+          "id": "KsmTf",
+          "name": "lbl5name",
+          "fill": "#FAFAF9",
+          "content": "Результат · Подписка",
+          "fontFamily": "DM Sans",
+          "fontSize": 14,
+          "fontWeight": "600"
+        },
+        {
+          "type": "text",
+          "id": "XFvh3",
+          "name": "lbl5metric",
+          "fill": "#6B6B70",
+          "content": "~35% conversion",
+          "fontFamily": "DM Sans",
+          "fontSize": 12,
+          "fontWeight": "normal"
+        }
+      ]
+    },
+    {
+      "type": "frame",
+      "id": "wbnlv",
+      "x": 393,
+      "y": 620,
+      "name": "Arrow 1",
+      "width": 64,
+      "height": 32,
+      "justifyContent": "center",
+      "alignItems": "center",
+      "children": [
+        {
+          "type": "text",
+          "id": "QwG4W",
+          "name": "arr1txt",
+          "fill": "#E85A76",
+          "content": "→",
+          "fontFamily": "Inter",
+          "fontSize": 24,
+          "fontWeight": "normal"
+        }
+      ]
+    },
+    {
+      "type": "frame",
+      "id": "g5eSU",
+      "x": 853,
+      "y": 620,
+      "name": "Arrow 2",
+      "width": 64,
+      "height": 32,
+      "justifyContent": "center",
+      "alignItems": "center",
+      "children": [
+        {
+          "type": "text",
+          "id": "fbL2N",
+          "name": "arr2txt",
+          "fill": "#E85A76",
+          "content": "→",
+          "fontFamily": "Inter",
+          "fontSize": 24,
+          "fontWeight": "normal"
+        }
+      ]
+    },
+    {
+      "type": "frame",
+      "id": "EjdBA",
+      "x": 1313,
+      "y": 620,
+      "name": "Arrow 3",
+      "width": 64,
+      "height": 32,
+      "justifyContent": "center",
+      "alignItems": "center",
+      "children": [
+        {
+          "type": "text",
+          "id": "7QJet",
+          "name": "arr3txt",
+          "fill": "#E85A76",
+          "content": "→",
+          "fontFamily": "Inter",
+          "fontSize": 24,
+          "fontWeight": "normal"
+        }
+      ]
+    },
+    {
+      "type": "frame",
+      "id": "a4way",
+      "x": 1773,
+      "y": 620,
+      "name": "Arrow 4",
+      "width": 64,
+      "height": 32,
+      "justifyContent": "center",
+      "alignItems": "center",
+      "children": [
+        {
+          "type": "text",
+          "id": "uT73k",
+          "name": "arr4txt",
+          "fill": "#32D583",
+          "content": "→",
+          "fontFamily": "Inter",
+          "fontSize": 24,
+          "fontWeight": "normal"
+        }
+      ]
+    },
+    {
+      "type": "rectangle",
+      "id": "X8m8p",
+      "x": 460,
+      "y": 1200,
+      "name": "Segment Line",
+      "fill": "#2A2A2E",
+      "width": 1760,
+      "height": 1
+    },
+    {
+      "type": "text",
+      "id": "MUA8w",
+      "x": 460,
+      "y": 1170,
+      "name": "Segment Label",
+      "fill": "#6366F1",
+      "content": "A/B СЕГМЕНТЫ HERO",
+      "fontFamily": "DM Sans",
+      "fontSize": 11,
+      "fontWeight": "700",
+      "letterSpacing": 1.5
+    },
+    {
+      "type": "text",
+      "id": "cYu8S",
+      "x": 460,
+      "y": 1188,
+      "name": "Segment Desc",
+      "fill": "#6B6B70",
+      "content": "Персонализированные варианты Hero-экрана под сегменты трафика. Подключаются через UTM или deep link.",
+      "fontFamily": "DM Sans",
+      "fontSize": 13,
+      "fontWeight": "normal"
+    },
+    {
+      "type": "frame",
+      "id": "ihAgH",
+      "x": 460,
+      "y": 1214,
+      "name": "Seg Label 1",
+      "layout": "vertical",
+      "gap": 4,
+      "children": [
+        {
+          "type": "text",
+          "id": "FpfKk",
+          "name": "slbl1tag",
+          "fill": "#6366F1",
+          "content": "SEGMENT A",
+          "fontFamily": "DM Sans",
+          "fontSize": 10,
+          "fontWeight": "700",
+          "letterSpacing": 1
+        },
+        {
+          "type": "text",
+          "id": "ugxYD",
+          "name": "slbl1name",
+          "fill": "#FAFAF9",
+          "content": "Похудение",
+          "fontFamily": "DM Sans",
+          "fontSize": 14,
+          "fontWeight": "600"
+        }
+      ]
+    },
+    {
+      "type": "frame",
+      "id": "yHcch",
+      "x": 920,
+      "y": 1214,
+      "name": "Seg Label 2",
+      "layout": "vertical",
+      "gap": 4,
+      "children": [
+        {
+          "type": "text",
+          "id": "T2pRT",
+          "name": "slbl2tag",
+          "fill": "#6366F1",
+          "content": "SEGMENT B",
+          "fontFamily": "DM Sans",
+          "fontSize": 10,
+          "fontWeight": "700",
+          "letterSpacing": 1
+        },
+        {
+          "type": "text",
+          "id": "ihiYs",
+          "name": "slbl2name",
+          "fill": "#FAFAF9",
+          "content": "Ягодицы",
+          "fontFamily": "DM Sans",
+          "fontSize": 14,
+          "fontWeight": "600"
+        }
+      ]
+    },
+    {
+      "type": "frame",
+      "id": "IdCHx",
+      "x": 1380,
+      "y": 1214,
+      "name": "Seg Label 3",
+      "layout": "vertical",
+      "gap": 4,
+      "children": [
+        {
+          "type": "text",
+          "id": "kPZnr",
+          "name": "slbl3tag",
+          "fill": "#6366F1",
+          "content": "SEGMENT C",
+          "fontFamily": "DM Sans",
+          "fontSize": 10,
+          "fontWeight": "700",
+          "letterSpacing": 1
+        },
+        {
+          "type": "text",
+          "id": "DciAM",
+          "name": "slbl3name",
+          "fill": "#FAFAF9",
+          "content": "Восстановление",
+          "fontFamily": "DM Sans",
+          "fontSize": 14,
+          "fontWeight": "600"
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "id": "DZBiX",
+      "x": 185,
+      "y": 1080,
+      "name": "Branch Arrow",
+      "fill": "#6366F1",
+      "content": "↓",
+      "fontFamily": "Inter",
+      "fontSize": 24,
+      "fontWeight": "normal"
+    },
+    {
+      "type": "rectangle",
+      "id": "47lnE",
+      "x": 195,
+      "y": 1100,
+      "name": "Branch Line H",
+      "fill": "#6366F166",
+      "width": 1200,
+      "height": 1
+    },
+    {
+      "type": "rectangle",
+      "id": "RTULT",
+      "x": 655,
+      "y": 1100,
+      "name": "Branch V1",
+      "fill": "#6366F166",
+      "width": 1,
+      "height": 180
+    },
+    {
+      "type": "rectangle",
+      "id": "jzpoO",
+      "x": 1115,
+      "y": 1100,
+      "name": "Branch V2",
+      "fill": "#6366F166",
+      "width": 1,
+      "height": 180
+    },
+    {
+      "type": "rectangle",
+      "id": "B50xu",
+      "x": 1575,
+      "y": 1100,
+      "name": "Branch V3",
+      "fill": "#6366F166",
+      "width": 1,
+      "height": 180
+    },
+    {
+      "type": "frame",
+      "id": "tz4o7",
+      "x": 2300,
+      "y": 220,
+      "name": "Funnel Note",
+      "width": 280,
+      "fill": "#16161A",
+      "cornerRadius": 16,
+      "stroke": {
+        "align": "inside",
+        "thickness": 1,
+        "fill": "#2A2A2E"
+      },
+      "layout": "vertical",
+      "gap": 16,
+      "padding": 20,
+      "children": [
+        {
+          "type": "text",
+          "id": "mGUKI",
+          "name": "noteTitle",
+          "fill": "#FAFAF9",
+          "content": "Funnel metrics (target)",
+          "fontFamily": "DM Sans",
+          "fontSize": 14,
+          "fontWeight": "700"
+        },
+        {
+          "type": "frame",
+          "id": "trGy4",
+          "name": "noteRow1",
+          "width": "fill_container",
+          "justifyContent": "space_between",
+          "children": [
+            {
+              "type": "text",
+              "id": "Dt6cB",
+              "name": "noteR1l",
+              "fill": "#6B6B70",
+              "content": "Hero → Quiz start",
+              "fontFamily": "DM Sans",
+              "fontSize": 12,
+              "fontWeight": "normal"
+            },
+            {
+              "type": "text",
+              "id": "wib4m",
+              "name": "noteR1v",
+              "fill": "#E85A76",
+              "content": "65%",
+              "fontFamily": "DM Sans",
+              "fontSize": 12,
+              "fontWeight": "700"
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "TICZ1",
+          "name": "noteRow2",
+          "width": "fill_container",
+          "justifyContent": "space_between",
+          "children": [
+            {
+              "type": "text",
+              "id": "UEwtZ",
+              "name": "noteR2l",
+              "fill": "#6B6B70",
+              "content": "Quiz completion",
+              "fontFamily": "DM Sans",
+              "fontSize": 12,
+              "fontWeight": "normal"
+            },
+            {
+              "type": "text",
+              "id": "bm4Dt",
+              "name": "noteR2v",
+              "fill": "#E85A76",
+              "content": "78%",
+              "fontFamily": "DM Sans",
+              "fontSize": 12,
+              "fontWeight": "700"
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "WeQkC",
+          "name": "noteRow3",
+          "width": "fill_container",
+          "justifyContent": "space_between",
+          "children": [
+            {
+              "type": "text",
+              "id": "YlKIm",
+              "name": "noteR3l",
+              "fill": "#6B6B70",
+              "content": "Result → Subscription",
+              "fontFamily": "DM Sans",
+              "fontSize": 12,
+              "fontWeight": "normal"
+            },
+            {
+              "type": "text",
+              "id": "FxBi8",
+              "name": "noteR3v",
+              "fill": "#32D583",
+              "content": "35%",
+              "fontFamily": "DM Sans",
+              "fontSize": 12,
+              "fontWeight": "700"
+            }
+          ]
+        },
+        {
+          "type": "rectangle",
+          "id": "BjZ9a",
+          "name": "noteDivider",
+          "fill": "#2A2A2E",
+          "width": "fill_container",
+          "height": 1
+        },
+        {
+          "type": "frame",
+          "id": "ogcKd",
+          "name": "noteRow4",
+          "width": "fill_container",
+          "justifyContent": "space_between",
+          "children": [
+            {
+              "type": "text",
+              "id": "lu1id",
+              "name": "noteR4l",
+              "fill": "#FAFAF9",
+              "content": "Total funnel CR",
+              "fontFamily": "DM Sans",
+              "fontSize": 13,
+              "fontWeight": "600"
+            },
+            {
+              "type": "text",
+              "id": "ocW1l",
+              "name": "noteR4v",
+              "fill": "#32D583",
+              "content": "~18%",
+              "fontFamily": "DM Sans",
+              "fontSize": 13,
+              "fontWeight": "700"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
